@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 15, "column": 0}, "map": {"version":3,"sources":["file:///Users/ad1065/Desktop/backend/my-rpg-frontend/app/page.tsx"],"sourcesContent":["const skills = [\n  \"SQL\",\n  \"Python\",\n  \"JavaScript\",\n  \"React\",\n  \"Next.js\",\n  \"Tailwind CSS\",\n  \"Git\",\n  \"GitHub\",\n  \"Docker\",\n  \"AWS\",\n  \"CI/CD\",\n  \"DevOps\",\n];\n\nexport default function Home() {\n  console.log(\"환경변수확인\", process.env.NEXT_PUBLIC_API_BASE_URL);\n  return (\n    <ul>\n      {skills.map((skills, idx) => (\n        <li key={idx}>{skills}</li>\n      ))}\n    </ul>\n  );\n}\n"],"names":[],"mappings":";;;;;;AAAA,MAAM,SAAS;IACb;IACA;IACA;IACA;IACA;IACA;IACA;IACA;IACA;IACA;IACA;IACA;CACD;AAEc,SAAS;IACtB,QAAQ,GAAG,CAAC;IACZ,qBACE,8OAAC;kBACE,OAAO,GAAG,CAAC,CAAC,QAAQ,oBACnB,8OAAC;0BAAc;eAAN;;;;;;;;;;AAIjB","debugId":null}}]
+}
